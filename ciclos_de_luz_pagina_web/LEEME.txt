@@ -1,0 +1,14 @@
+CICLOS DE LUZ — ARCHIVOS DE LA PÁGINA
+
+Contenido:
+- index.html: página web.
+- assets/portada-ritual.png: portada original del producto.
+
+Para publicar:
+1. Extrae este ZIP en tu computadora.
+2. Crea un repositorio público en GitHub.
+3. Sube index.html y la carpeta assets completa (con portada-ritual.png dentro).
+4. En Settings > Pages, elige Deploy from a branch, branch main y folder /(root).
+5. Guarda y espera a que GitHub Pages muestre la dirección pública.
+
+El botón de compra ya contiene el Hotlink de afiliada proporcionado.
